@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, type FormEvent } from 'react'
-import { Mail, Send } from 'lucide-react'
+import { Mail, MapPin, Phone, Send } from 'lucide-react'
 import { GithubIcon, LinkedinIcon } from '@/components/brand-icons'
 import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
@@ -39,6 +39,14 @@ export function Contact() {
               <Mail className="size-5 text-accent" aria-hidden="true" />
               {profile.email}
             </a>
+            <a href={profile.phoneHref} className="inline-flex items-center gap-3 text-foreground hover:text-primary">
+              <Phone className="size-5 text-accent" aria-hidden="true" />
+              {profile.phone}
+            </a>
+            <address className="inline-flex items-start gap-3 not-italic text-muted-foreground">
+              <MapPin className="mt-0.5 size-5 shrink-0 text-accent" aria-hidden="true" />
+              {profile.address}
+            </address>
             <div className="flex gap-3 pt-2">
               <a
                 href={profile.github}

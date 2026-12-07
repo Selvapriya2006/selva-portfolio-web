@@ -2,10 +2,13 @@ export const profile = {
   name: 'Selvapriya',
   role: 'Cyber Security Engineer · AI Enthusiast',
   tagline: 'Final Year B.E. Computer Science & Engineering (Cyber Security)',
-  location: 'Tamil Nadu, India',
-  email: 'selvapriya@example.com',
+  location: 'Chengalpattu, Tamil Nadu',
+  address: 'No. 10, Thirupporur, Chengalpattu, Tamil Nadu – 603110',
+  email: 'selvapriyak312@gmail.com',
+  phone: '+91 93632 56013',
+  phoneHref: 'tel:+919363256013',
   github: 'https://github.com/selvapriya',
-  linkedin: 'https://www.linkedin.com/in/selvapriya',
+  linkedin: 'https://www.linkedin.com/in/selvapriya-k-155900294',
   resume: '/Selvapriya-Resume.pdf',
 }
 
@@ -45,27 +48,30 @@ export const interests = ['Agentic AI', 'Generative AI', 'Cyber Security', 'Web 
 
 export const projects = [
   {
-    title: 'AI-Powered Network Intrusion Detection',
+    title: 'DNA Encryption & Decryption System',
+    year: '2023',
     description:
-      'A machine learning IDS trained on the NSL-KDD dataset that classifies live traffic as benign or malicious and raises real-time alerts on a monitoring dashboard.',
-    image: '/projects/threat-detection.png',
-    tags: ['Python', 'Scikit-learn', 'Wireshark', 'Flask'],
+      'A secure data encryption and decryption system inspired by DNA sequence encoding, focused on cryptography and data security.',
+    image: '/projects/dna-encryption.png',
+    tags: ['Python', 'Django', 'MySQL', 'Cryptography'],
     github: 'https://github.com/selvapriya',
   },
   {
-    title: 'PhishGuard: Phishing Email Detector',
+    title: 'Predictive Maintenance (IBM)',
+    year: '2024',
     description:
-      'An NLP-based classifier and browser extension that flags phishing emails and malicious URLs by analysing headers, links, and language patterns.',
-    image: '/projects/phishing-ai.png',
-    tags: ['NLP', 'Python', 'JavaScript', 'REST API'],
+      'A machine learning model that predicts equipment failures and optimises maintenance schedules, with a focus on data analysis and reliability improvement.',
+    image: '/projects/predictive-maintenance.png',
+    tags: ['Python', 'Machine Learning', 'Django', 'MySQL'],
     github: 'https://github.com/selvapriya',
   },
   {
-    title: 'CipherVault: Secure Password Manager',
+    title: 'Movie Online Ticket Booking Website',
+    year: '2025',
     description:
-      'A zero-knowledge password manager using AES-256 encryption, PBKDF2 key derivation, and two-factor authentication to keep credentials safe.',
-    image: '/projects/secure-vault.png',
-    tags: ['Cryptography', 'Java', 'SQL', '2FA'],
+      'A full-stack web app with a responsive Bootstrap UI, interactive seat booking, and secure user authentication.',
+    image: '/projects/movie-booking.png',
+    tags: ['Angular', 'Django', 'MySQL', 'Bootstrap'],
     github: 'https://github.com/selvapriya',
   },
 ]
@@ -88,37 +94,45 @@ export const certifications = [
 
 export const experiences = [
   {
-    role: 'Cyber Security Intern',
-    company: 'SecureNet Solutions',
-    period: 'Jun 2025 — Aug 2025',
+    role: 'Network Security Tracker for Content, SIM & URL Blocking',
+    company: 'Cyber Crime Wing · Tamil Nadu Cyber Crime Police Station',
+    period: 'Jun 01 — Jul 31, 2026',
+    type: 'Offline · Team project · 1-month internship',
     points: [
-      'Performed vulnerability assessments on internal web apps using Burp Suite and Nmap.',
-      'Documented findings mapped to OWASP Top 10 and helped remediate 20+ issues.',
+      'Developed a centralised dashboard for monitoring content filtering, SIM activations, and URL blocking through a network gateway.',
+      'Integrated a centralised server and database for efficient security event tracking, analysis, and visualisation.',
     ],
   },
   {
-    role: 'AI & Automation Intern',
-    company: 'TechSpark Labs',
-    period: 'Dec 2024 — Feb 2025',
+    role: 'Cyber Security Image Tracking',
+    company: 'Pinacle Lab',
+    period: 'Sep 16 — Oct 16, 2025',
+    type: 'Online · 1-month internship',
     points: [
-      'Built an LLM-powered agent to triage security alerts and summarise incidents.',
-      'Reduced manual alert review time for the SOC team by automating log parsing.',
+      'Implemented RSA and DSA-based encryption techniques for secure data protection and authentication.',
+      'Developed an image/photo tracking module to monitor and manage image-related activities securely.',
     ],
   },
+]
+
+export const education = [
   {
-    role: 'Core Member · Cyber Security Club',
-    company: 'College Technical Society',
-    period: '2023 — Present',
-    points: [
-      'Organised CTF events and hands-on workshops on ethical hacking for 200+ students.',
-      'Mentored juniors on Linux fundamentals and secure coding practices.',
-    ],
+    school: 'Dhanalakshmi Srinivasan College of Engineering and Technology',
+    degree: 'B.E. Computer Science and Engineering (Cyber Security)',
+    period: '2023 — 2027',
+    score: 'CGPA 7.61 / 10',
+  },
+  {
+    school: 'Government Girls Higher Secondary School, Thirupporur',
+    degree: 'Higher Secondary Education',
+    period: '2021 — 2023',
+    score: '7.3 / 10',
   },
 ]
 
 export const codingProfiles = [
   { name: 'GitHub', handle: '@selvapriya', stat: 'Open-source security tools', href: 'https://github.com/selvapriya', icon: 'github' },
-  { name: 'LinkedIn', handle: 'in/selvapriya', stat: 'Professional network', href: 'https://www.linkedin.com/in/selvapriya', icon: 'linkedin' },
+  { name: 'LinkedIn', handle: 'in/selvapriya-k-155900294', stat: 'Professional network', href: 'https://www.linkedin.com/in/selvapriya-k-155900294', icon: 'linkedin' },
   { name: 'LeetCode', handle: 'selvapriya', stat: 'Data structures & algorithms', href: 'https://leetcode.com/selvapriya', icon: 'code' },
   { name: 'TryHackMe', handle: 'selvapriya', stat: 'Hands-on security labs', href: 'https://tryhackme.com/p/selvapriya', icon: 'flag' },
 ]

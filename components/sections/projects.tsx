@@ -12,7 +12,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="featured projects"
           title="Things I've built"
-          description="Security tools and AI systems built to solve real problems."
+          description="Cryptography, machine learning, and full-stack projects built to solve real problems."
         />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, i) => (
@@ -28,7 +28,10 @@ export function Projects() {
                   />
                 </div>
                 <div className="flex flex-1 flex-col gap-4 p-6">
-                  <h3 className="text-balance text-xl font-semibold">{project.title}</h3>
+                  <div className="flex flex-col gap-1">
+                    <p className="font-mono text-xs text-accent">{project.year}</p>
+                    <h3 className="text-balance text-xl font-semibold">{project.title}</h3>
+                  </div>
                   <p className="flex-1 text-pretty text-sm leading-relaxed text-muted-foreground">{project.description}</p>
                   <ul className="flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
