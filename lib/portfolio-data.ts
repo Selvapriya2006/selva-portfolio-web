@@ -20,26 +20,28 @@ export const navLinks = [
 
 export const skillGroups = [
   {
+    title: 'Programming & Web',
+    icon: 'code',
+    skills: ['Python', 'HTML', 'CSS', 'JavaScript', 'SQL (basic)', 'Firebase', 'Git & GitHub'],
+  },
+  {
+    title: 'AI & Generative AI',
+    icon: 'brain',
+    skills: ['Generative AI', 'Prompt Engineering', 'ChatGPT', 'Microsoft Copilot'],
+  },
+  {
     title: 'Cyber Security',
     icon: 'shield',
-    skills: ['Network Security', 'Penetration Testing', 'Vulnerability Assessment', 'OWASP Top 10', 'Cryptography', 'SIEM & Log Analysis'],
+    skills: ['Cyber Security', 'Kali Linux', 'Nmap', 'Burp Suite', 'Wireshark'],
   },
   {
-    title: 'Security Tools',
+    title: 'Tools',
     icon: 'terminal',
-    skills: ['Kali Linux', 'Wireshark', 'Burp Suite', 'Nmap', 'Metasploit', 'Splunk'],
-  },
-  {
-    title: 'Programming',
-    icon: 'code',
-    skills: ['Python', 'Java', 'C / C++', 'JavaScript', 'SQL', 'Bash'],
-  },
-  {
-    title: 'AI & Development',
-    icon: 'brain',
-    skills: ['LLM Agents', 'Machine Learning', 'Scikit-learn', 'React / Next.js', 'Flask', 'Git & GitHub'],
+    skills: ['VS Code', 'GitHub', 'Postman', 'Firebase', 'ChatGPT', 'Microsoft Copilot'],
   },
 ]
+
+export const interests = ['Agentic AI', 'Generative AI', 'Cyber Security', 'Web Development', 'Blockchain Technology']
 
 export const projects = [
   {

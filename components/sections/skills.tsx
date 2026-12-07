@@ -11,8 +11,8 @@ export function Skills() {
       <div className="mx-auto flex max-w-6xl flex-col gap-12 px-5">
         <SectionHeading
           eyebrow="technical skills"
-          title="My security & engineering toolkit"
-          description="From packet captures to production code, the tools and concepts I use every day."
+          title="Skills & tools I work with"
+          description="Languages, AI tools, and security tooling I use to build and protect real-world solutions."
         />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {skillGroups.map((group, i) => {
