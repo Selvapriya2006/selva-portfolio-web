@@ -54,7 +54,7 @@ export const projects = [
       'A secure data encryption and decryption system inspired by DNA sequence encoding, focused on cryptography and data security.',
     image: '/projects/dna-encryption.png',
     tags: ['Python', 'Django', 'MySQL', 'Cryptography'],
-    github: 'https://github.com/selvapriya2006',
+    github: 'https://github.com/selvapriya2006/DNA-spoofing',
   },
   {
     title: 'Predictive Maintenance (IBM)',
@@ -63,7 +63,7 @@ export const projects = [
       'A machine learning model that predicts equipment failures and optimises maintenance schedules, with a focus on data analysis and reliability improvement.',
     image: '/projects/predictive-maintenance.png',
     tags: ['Python', 'Machine Learning', 'Django', 'MySQL'],
-    github: 'https://github.com/selvapriya2006',
+    github: 'https://github.com/selvapriya2006/https-github.com-SelvapriyaK123-SelvapriyaK-Machinery-Maintenance',
   },
   {
     title: 'Movie Online Ticket Booking Website',
