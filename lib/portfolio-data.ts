@@ -7,7 +7,7 @@ export const profile = {
   email: 'selvapriyak312@gmail.com',
   phone: '+91 93632 56013',
   phoneHref: 'tel:+919363256013',
-  github: 'https://github.com/selvapriya',
+  github: 'https://github.com/selvapriya2006',
   linkedin: 'https://www.linkedin.com/in/selvapriya-k-155900294',
   resume: '/Selvapriya-Resume.pdf',
 }
@@ -54,7 +54,7 @@ export const projects = [
       'A secure data encryption and decryption system inspired by DNA sequence encoding, focused on cryptography and data security.',
     image: '/projects/dna-encryption.png',
     tags: ['Python', 'Django', 'MySQL', 'Cryptography'],
-    github: 'https://github.com/selvapriya',
+    github: 'https://github.com/selvapriya2006',
   },
   {
     title: 'Predictive Maintenance (IBM)',
@@ -63,7 +63,7 @@ export const projects = [
       'A machine learning model that predicts equipment failures and optimises maintenance schedules, with a focus on data analysis and reliability improvement.',
     image: '/projects/predictive-maintenance.png',
     tags: ['Python', 'Machine Learning', 'Django', 'MySQL'],
-    github: 'https://github.com/selvapriya',
+    github: 'https://github.com/selvapriya2006',
   },
   {
     title: 'Movie Online Ticket Booking Website',
@@ -72,7 +72,7 @@ export const projects = [
       'A full-stack web app with a responsive Bootstrap UI, interactive seat booking, and secure user authentication.',
     image: '/projects/movie-booking.png',
     tags: ['Angular', 'Django', 'MySQL', 'Bootstrap'],
-    github: 'https://github.com/selvapriya',
+    github: 'https://github.com/selvapriya2006',
   },
 ]
 
@@ -131,7 +131,7 @@ export const education = [
 ]
 
 export const codingProfiles = [
-  { name: 'GitHub', handle: '@selvapriya', stat: 'Open-source security tools', href: 'https://github.com/selvapriya', icon: 'github' },
+  { name: 'GitHub', handle: '@selvapriya2006', stat: 'Open-source security tools', href: 'https://github.com/selvapriya2006', icon: 'github' },
   { name: 'LinkedIn', handle: 'in/selvapriya-k-155900294', stat: 'Professional network', href: 'https://www.linkedin.com/in/selvapriya-k-155900294', icon: 'linkedin' },
-  { name: 'LeetCode', handle: 'selvapriya', stat: 'Data structures & algorithms', href: 'https://leetcode.com/selvapriya', icon: 'code' },
+  { name: 'LeetCode', handle: 'selvapriyakumaresan', stat: 'Data structures & algorithms', href: 'https://leetcode.com/u/selvapriyakumaresan/', icon: 'code' },
 ]
