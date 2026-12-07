@@ -134,5 +134,4 @@ export const codingProfiles = [
   { name: 'GitHub', handle: '@selvapriya', stat: 'Open-source security tools', href: 'https://github.com/selvapriya', icon: 'github' },
   { name: 'LinkedIn', handle: 'in/selvapriya-k-155900294', stat: 'Professional network', href: 'https://www.linkedin.com/in/selvapriya-k-155900294', icon: 'linkedin' },
   { name: 'LeetCode', handle: 'selvapriya', stat: 'Data structures & algorithms', href: 'https://leetcode.com/selvapriya', icon: 'code' },
-  { name: 'TryHackMe', handle: 'selvapriya', stat: 'Hands-on security labs', href: 'https://tryhackme.com/p/selvapriya', icon: 'flag' },
 ]
