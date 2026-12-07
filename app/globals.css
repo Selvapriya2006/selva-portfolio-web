@@ -1,0 +1,143 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-space-grotesk), 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), 'JetBrains Mono', ui-monospace, monospace;
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Palette: void (bg), ink (fg), violet (primary), electric blue (accent), slate (muted) */
+:root {
+  color-scheme: dark;
+  --background: oklch(0.13 0.025 275);
+  --foreground: oklch(0.96 0.01 275);
+  --card: oklch(0.17 0.03 275);
+  --card-foreground: oklch(0.96 0.01 275);
+  --popover: oklch(0.17 0.03 275);
+  --popover-foreground: oklch(0.96 0.01 275);
+  --primary: oklch(0.65 0.22 295);
+  --primary-foreground: oklch(0.98 0.01 275);
+  --secondary: oklch(0.21 0.035 275);
+  --secondary-foreground: oklch(0.96 0.01 275);
+  --muted: oklch(0.21 0.035 275);
+  --muted-foreground: oklch(0.72 0.03 275);
+  --accent: oklch(0.7 0.17 245);
+  --accent-foreground: oklch(0.13 0.025 275);
+  --destructive: oklch(0.65 0.2 22);
+  --border: oklch(0.96 0.01 275 / 10%);
+  --input: oklch(0.96 0.01 275 / 14%);
+  --ring: oklch(0.65 0.22 295);
+  --radius: 0.875rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@utility text-gradient {
+  background-image: linear-gradient(100deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-gradient-brand {
+  background-image: linear-gradient(100deg, var(--primary), var(--accent));
+}
+
+@utility grid-backdrop {
+  background-image:
+    linear-gradient(to right, oklch(0.96 0.01 275 / 5%) 1px, transparent 1px),
+    linear-gradient(to bottom, oklch(0.96 0.01 275 / 5%) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 30%, black 20%, transparent 75%);
+}
+
+@utility glow-border {
+  position: relative;
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, oklch(0.65 0.22 295 / 70%), transparent 40%, transparent 60%, oklch(0.7 0.17 245 / 70%));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(400%); }
+}
+@keyframes flow {
+  to { stroke-dashoffset: -24; }
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+@keyframes pulse-node {
+  0%, 100% { box-shadow: 0 0 0 0 oklch(0.65 0.22 295 / 0%); }
+  50% { box-shadow: 0 0 24px 2px oklch(0.65 0.22 295 / 45%); }
+}
+
+.animate-scan { animation: scan 4s linear infinite; }
+.animate-flow { animation: flow 1s linear infinite; }
+.animate-blink { animation: blink 1s step-end infinite; }
+.animate-pulse-node { animation: pulse-node 3s ease-in-out infinite; }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .animate-scan, .animate-flow, .animate-blink, .animate-pulse-node { animation: none; }
+}
