@@ -92,6 +92,15 @@ export const projects = [
   tags: ['Python', 'Flask', 'AI', 'HTML', 'CSS', 'JavaScript'],
   github: 'https://github.com/selvapriya2006',
 },
+{
+  title: 'AutoRedX - Autonomous Cyber Threat Simulation Agent',
+  year: '2026',
+  description:
+    'A Streamlit-based security assessment platform that performs reconnaissance, vulnerability analysis, risk scoring, and automated report generation. The system uses multiple agents including ReconAgent, AnalysisAgent, ReportAgent, and Orchestrator to automate cybersecurity assessment workflows and store results using SQLite.',
+  image: '/projects/autoredx.png',
+  tags: ['Python', 'Streamlit', 'Cybersecurity', 'SQLite', 'Nmap', 'AI'],
+  github: 'https://github.com/selvapriya2006',
+},
 ]
 
 export const agentSteps = [
