@@ -3,11 +3,11 @@ export const profile = {
   role: 'Cyber Security Engineer · AI Enthusiast',
   tagline: 'Final Year B.E. Computer Science & Engineering (Cyber Security)',
   location: 'Chengalpattu, Tamil Nadu',
-  address: 'No. 10, Thirupporur, Chengalpattu, Tamil Nadu – 603110',
+  address: 'No. 10,Anna Nagar Street , Kannagapattu , Thirupporur, Chengalpattu, Tamil Nadu – 603110',
   email: 'selvapriyak312@gmail.com',
   phone: '+91 93632 56013',
   phoneHref: 'tel:+919363256013',
-  github: 'https://github.com/selvapriya',
+  github: 'https://github.com/selvapriya2006',
   linkedin: 'https://www.linkedin.com/in/selvapriya-k-155900294',
   resume: '/Selvapriya-Resume.pdf',
 }
@@ -54,7 +54,7 @@ export const projects = [
       'A secure data encryption and decryption system inspired by DNA sequence encoding, focused on cryptography and data security.',
     image: '/projects/dna-encryption.png',
     tags: ['Python', 'Django', 'MySQL', 'Cryptography'],
-    github: 'https://github.com/selvapriya',
+    github: 'https://github.com/selvapriya2006',
   },
   {
     title: 'Predictive Maintenance (IBM)',
@@ -63,7 +63,7 @@ export const projects = [
       'A machine learning model that predicts equipment failures and optimises maintenance schedules, with a focus on data analysis and reliability improvement.',
     image: '/projects/predictive-maintenance.png',
     tags: ['Python', 'Machine Learning', 'Django', 'MySQL'],
-    github: 'https://github.com/selvapriya',
+    github: 'https://github.com/selvapriya2006',
   },
   {
     title: 'Movie Online Ticket Booking Website',
@@ -72,8 +72,26 @@ export const projects = [
       'A full-stack web app with a responsive Bootstrap UI, interactive seat booking, and secure user authentication.',
     image: '/projects/movie-booking.png',
     tags: ['Angular', 'Django', 'MySQL', 'Bootstrap'],
-    github: 'https://github.com/selvapriya',
+    github: 'https://github.com/selvapriya2006',
   },
+  {
+  title: 'Blockchain Based Application',
+  year: '2026',
+  description:
+    'A Python-based blockchain application demonstrating core blockchain concepts such as block creation, hash generation, secure data storage, and block linking. Designed to showcase transparency, data integrity, security, and immutability in distributed systems.',
+  image: '/projects/blockchain.png',
+  tags: ['Python', 'Blockchain', 'SHA-256', 'Security'],
+  github: 'https://github.com/selvapriya2006',
+},
+{
+  title: 'PYTHON-AI Virtual Assistant',
+  year: '2026',
+  description:
+    'An AI-powered web application developed using Python and Flask that processes voice and text commands to perform tasks such as YouTube video searching and Gmail email composition. The system uses natural language command processing to provide an interactive and intelligent user experience.',
+  image: '/projects/python-ai.png',
+  tags: ['Python', 'Flask', 'AI', 'HTML', 'CSS', 'JavaScript'],
+  github: 'https://github.com/selvapriya2006',
+},
 ]
 
 export const agentSteps = [
@@ -131,7 +149,7 @@ export const education = [
 ]
 
 export const codingProfiles = [
-  { name: 'GitHub', handle: '@selvapriya', stat: 'Open-source security tools', href: 'https://github.com/selvapriya', icon: 'github' },
+  { name: 'GitHub', handle: '@selvapriya', stat: 'Open-source security tools', href: 'https://github.com/selvapriya2006', icon: 'github' },
   { name: 'LinkedIn', handle: 'in/selvapriya-k-155900294', stat: 'Professional network', href: 'https://www.linkedin.com/in/selvapriya-k-155900294', icon: 'linkedin' },
   { name: 'LeetCode', handle: 'selvapriya', stat: 'Data structures & algorithms', href: 'https://leetcode.com/selvapriya', icon: 'code' },
   { name: 'TryHackMe', handle: 'selvapriya', stat: 'Hands-on security labs', href: 'https://tryhackme.com/p/selvapriya', icon: 'flag' },
