@@ -2,7 +2,7 @@ export const profile = {
   name: 'Selvapriya',
   role: 'Cyber Security Engineer · AI Enthusiast',
   tagline: 'Final Year B.E. Computer Science & Engineering (Cyber Security)',
-  location: 'Chengalpattu, Tamil Nadu',
+  location: 'Thiruporur,Chengalpattu, Tamil Nadu',
   address: 'No. 10,Anna Nagar Street , Kannagapattu , Thirupporur, Chengalpattu, Tamil Nadu – 603110',
   email: 'selvapriyak312@gmail.com',
   phone: '+91 93632 56013',
@@ -111,12 +111,121 @@ export const agentSteps = [
 ]
 
 export const certifications = [
-  { title: 'Google Cybersecurity Professional Certificate', issuer: 'Google · Coursera', year: '2025' },
-  { title: 'Certified in Cybersecurity (CC)', issuer: 'ISC2', year: '2025' },
-  { title: 'Introduction to Cyber Security', issuer: 'Cisco Networking Academy', year: '2024' },
-  { title: 'Ethical Hacking Essentials', issuer: 'EC-Council', year: '2024' },
-  { title: 'Python for Data Science & AI', issuer: 'IBM', year: '2024' },
-  { title: 'AWS Cloud Practitioner Essentials', issuer: 'Amazon Web Services', year: '2023' },
+   {
+  title: 'Industrial Visit Program - Cybersecurity & Networking',
+  issuer: 'Cyberentityz Ethical Hacker Society',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_cybersecurity-ethicalhacking-industrialvisit-share-7466488915047190528-kFwP/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'FIIT Certified Software Expert (FCSE) - Python Full Stack Development',
+  issuer: 'FIIT, Chennai',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_fcse-fiit-softwaredevelopment-share-7466488196768366593-yTy1/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Value Added Course on Mobile Application Security',
+  issuer: 'Skill-Byte',
+  year: '2026',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_mobileapplicationsecurity-cybersecurity-learningjourney-share-7466494564498026496-54Bk/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Professional Cybersecurity Course',
+  issuer: 'Cybrary',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_cybrary-cybersecurity-coursecompletion-share-7390994997816381441-ZPYK/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Introduction to Cybersecurity',
+  issuer: 'Cisco Networking Academy',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_cybersecurity-networking-ciscoacademy-share-7373402597908664320-bTJl/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Fundamentals of Cyber Security',
+  issuer: 'upGrad',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7314275294821982208-v1wz/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'AI for Beginners',
+  issuer: 'HP LIFE',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7295063033612054529-SeHV/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Introduction to Cyber Crime',
+  issuer: 'Simplilearn SkillUp',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7303759499188715520-1F-v/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Introduction to Cybersecurity Awareness',
+  issuer: 'HP LIFE',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7295069978473504768-BQyy/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Crafting a Winning SEO Strategy: A Guide for In-House Marketers',
+  issuer: 'Semrush Academy',
+  year: '2026',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7303066601258369024-VxE1/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Innovation Ambassador Training – Advanced Level',
+  issuer: "MoE's Innovation Cell & AICTE",
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7321149189000708096-eItZ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Microsoft Digital Literacy Certification',
+  issuer: 'Microsoft',
+  year: '2023',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7296064861732487168-uNin/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Introduction to 3D Printing',
+  issuer: 'HP LIFE',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7295791503799398400-Us7N/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'UI/UX for Beginners',
+  issuer: 'Great Learning Academy',
+  year: '2024',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7259836430607134720-qhnP/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Participant - CodeQuezt #23 Coding Challenge',
+  issuer: 'Naukri Campus',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_i-am-delighted-to-share-that-i-actively-share-7373319158249410560-zceq/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Participant - TATA Crucible Campus Quiz 2025',
+  issuer: 'Tata Group',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_tatacrucible2025-learningjourney-quizcompetition-share-7466490698675015681-UhLL/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Participant - Tata Crucible Campus Quiz 2025 (Prelims Level 1)',
+  issuer: 'Tata Group & Internshala',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_tatacrucible2025-campusquiz-learningneverstops-share-7466490308982116352-cg_6/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'Goldman Sachs Interview Preparation Program',
+  issuer: 'Unstop',
+  year: '2025',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7359223681874612226-jFbI/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+  {
+  title: 'JobReady Employability Skills Program',
+  issuer: 'Wadhwani Foundation',
+  year: '2024',
+  link: 'https://www.linkedin.com/posts/selvapriya-k-155900294_share-7262490971999776768-LfsH/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdTLNEBHJ9XL8jFG6-9sjZHrKe3TjH3glE',
+},
+ 
 ]
 
 export const experiences = [
@@ -158,7 +267,7 @@ export const education = [
 ]
 
 export const codingProfiles = [
-  { name: 'GitHub', handle: '@selvapriya', stat: 'Open-source security tools', href: 'https://github.com/selvapriya2006', icon: 'github' },
+  { name: 'GitHub', handle: '@selvapriya2006', stat: 'Open-source security tools', href: 'https://github.com/selvapriya2006', icon: 'github' },
   { name: 'LinkedIn', handle: 'in/selvapriya-k-155900294', stat: 'Professional network', href: 'https://www.linkedin.com/in/selvapriya-k-155900294', icon: 'linkedin' },
   { name: 'LeetCode', handle: 'selvapriya', stat: 'Data structures & algorithms', href: 'https://leetcode.com/selvapriya', icon: 'code' },
   { name: 'TryHackMe', handle: 'selvapriya', stat: 'Hands-on security labs', href: 'https://tryhackme.com/p/selvapriya', icon: 'flag' },
