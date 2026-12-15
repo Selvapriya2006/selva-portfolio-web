@@ -19,6 +19,7 @@ export function Certifications() {
                   <h3 className="text-pretty font-semibold leading-snug">{cert.title}</h3>
                   <p className="text-sm text-muted-foreground">{cert.issuer}</p>
                   <p className="font-mono text-xs text-primary">{cert.year}</p>
+                  <p className="font-mono text-xs text-primary">{cert.link}</p>
                 </div>
               </li>
             </Reveal>
